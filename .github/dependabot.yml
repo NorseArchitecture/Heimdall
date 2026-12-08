@@ -5,7 +5,7 @@ version: 2
 # a bad or hijacked tag has time to be pulled. The same shape SkunkWerkx/HyperUuid runs.
 #
 # No nuget entry, deliberately: every realm's third-party package references float (`*`,
-# `11.*-*`), so there is nothing for Dependabot to bump, and the Norse.* packages are moved by
+# `11.*`), so there is nothing for Dependabot to bump, and the Norse.* packages are moved by
 # sound-gjallarhorn.yml after each realm's tagged release, never by Dependabot. The SDK is pinned
 # once, in global.json (Ginnungagap's config/global.json), and never by a bot. Security updates
 # (Dependabot alerts) are a repository setting, on org-wide, and need none of this file.
