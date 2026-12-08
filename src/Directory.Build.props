@@ -16,9 +16,10 @@
 		     ({Realm}.Web.Server); a no-op everywhere else. -->
 		<NoDefaultLaunchSettingsFile>true</NoDefaultLaunchSettingsFile>
 		<!-- NU5104: a stable-versioned package depending on a prerelease package. Every Norse package
-		     targets net11.0 (still in preview) and is itself pre-1.0 — a stable Norse package will
-		     routinely take a prerelease dependency (e.g. Microsoft.AspNetCore.Components.*) because no
-		     stable release exists yet for a preview TFM. Platform-wide, not a per-project workaround. -->
+		     is stable-versioned and pre-1.0 (0.0.x), and a Norse package will routinely take a prerelease
+		     dependency whose stable release does not exist yet (OpenIddict 8 previews, BlazingStory
+		     previews, Norse-suffixed forks such as Norse.Blazilla). Platform-wide, not a per-project
+		     workaround. -->
 		<NoWarn>$(NoWarn);NU5104</NoWarn>
 		<PackageId>Norse.$(MSBuildProjectName)</PackageId>
 		<!-- Packed only if the project itself drops a README.md next to its csproj — see the
