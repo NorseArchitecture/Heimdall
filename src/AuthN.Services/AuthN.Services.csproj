@@ -10,7 +10,7 @@
 		<NorseRef Include="Abstractions.Contracts">
 			<Repo>Asgard</Repo>
 		</NorseRef>
-		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="11.*-*" />
+		<PackageReference Include="Microsoft.AspNetCore.Authorization" Version="11.*" />
 		<PackageReference Include="System.ServiceModel.Primitives" Version="10.*" />
 	</ItemGroup>
 </Project>

@@ -36,7 +36,7 @@ Heimdall is **the gate** — `Norse.AuthN`: the authn story built on Himinbjörg
 
 - `dotnet build Heimdall.slnx` — warnings are errors; a single warning fails.
 - `dotnet test Heimdall.slnx` — xUnit v3 + Shouldly on Microsoft.Testing.Platform. **VSTest `--filter` does NOT work** — use `dotnet test tests/AuthN.Services.Tests -- --filter-class "*.RequestContractTests"`.
-- SDK pinned by `global.json`: `11.0.100-` prerelease. `gen/` holds only the scattered generator-bootstrap props — empty by design until a generator lands here.
+- SDK pinned by `global.json`: `11.0.100`. `gen/` holds only the scattered generator-bootstrap props — empty by design until a generator lands here.
 
 ## Architecture Facts (decided — do not re-litigate)
 

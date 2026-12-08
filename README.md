@@ -68,7 +68,7 @@ dotnet build Heimdall.slnx   # warnings are errors — a single warning fails
 dotnet test Heimdall.slnx    # xUnit v3 + Shouldly on Microsoft.Testing.Platform
 ```
 
-Requires the .NET 11 preview SDK pinned by `global.json`. The realm builds standalone — it is its own clone target, not only a Bifröst submodule. `RequestContractTests` is the wire tier's purity lock: no `[Authorize]` on wire records, no mediator-law assembly reference, a trailing `CancellationToken` on every service method, and `[OperationContract]` on every operation of all six contracts — a code-first gRPC method without it is a silently dead endpoint.
+Requires the .NET 11 SDK pinned by `global.json`. The realm builds standalone — it is its own clone target, not only a Bifröst submodule. `RequestContractTests` is the wire tier's purity lock: no `[Authorize]` on wire records, no mediator-law assembly reference, a trailing `CancellationToken` on every service method, and `[OperationContract]` on every operation of all six contracts — a code-first gRPC method without it is a silently dead endpoint.
 
 ## Status
 
